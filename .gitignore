@@ -9,3 +9,11 @@ __pycache__/
 .env
 Data-VF/
 data-VF/
+
+# Local review notes and screenshots; not required submission artifacts.
+/report/LAB_REVIEW.md
+/report/evidence/
+
+# Local review notes and screenshots; not required submission artifacts.
+/report/LAB_REVIEW.md
+/report/evidence/

@@ -1,6 +1,6 @@
 # Báo cáo Day 14 — Nguyễn Hải Đăng — 2A202603190
 
-> Hoàn thiện ngày 27/11/2026 (GMT+7). Mục 1 giữ nguyên từ commit `4d01d99`. AI hỗ trợ tổng hợp số liệu, kiểm tra và diễn đạt báo cáo; học viên đã xác nhận tự rà các nghi vấn nhãn và xác nhận kết luận đối chiếu ở mục 2–3. Bằng chứng kiểm tra kỹ thuật và xuất nhãn cuối được ghi trong [biên bản kiểm tra](../LAB_REVIEW.md).
+> Hoàn thiện ngày 27/11/2026 (GMT+7). Mục 1 giữ nguyên từ commit `4d01d99`. AI hỗ trợ tổng hợp số liệu, kiểm tra và diễn đạt báo cáo; học viên đã xác nhận tự rà các nghi vấn nhãn và xác nhận kết luận đối chiếu ở mục 2–3. Kiểm tra cuối: 49 tests đạt, selftest in `TẤT CẢ OK`, danh sách frame khớp ID/SEED, bản xuất B có 12 frame và không Track.
 
 - Mã học viên dùng với `--student`: `190`
 - `seed_tag` trong `frames_A.txt`: `393590736f`
@@ -74,7 +74,7 @@ Số đo cuối được kiểm lại sau khi bấm Save CVAT và xuất lại �
 | Tổng | 151 | 73 | 10 | 8 | 35.9 |
 
 - Loại sửa chiếm chi phí quy ước lớn nhất là xóa hộp thừa: `73 × 0.3 = 21.9`, tiếp đến thêm hộp sót 10.0 và sửa hộp ghép 4.0. Một lần thêm vẫn có trọng số cao nhất (1.0). s05f46 có chi phí cao nhất (7.5), gồm 4 hộp cần thêm. Không có telemetry để xác định loại nào tốn nhiều thời gian thực nhất.
-- Đã có lượt rà ảnh 7 camera/BEV bằng AI trên cả 3 frame A và 12 frame B. Học viên đã xác nhận tự rà bảy nghi vấn ghi trong [biên bản kiểm tra](../LAB_REVIEW.md). Không có thay đổi hình học giữa bản export B trước và sau xác nhận; xác nhận của học viên không phải kết quả QC độc lập.
+- Đã có lượt rà ảnh 7 camera/BEV bằng AI trên cả 3 frame A và 12 frame B. Học viên đã xác nhận tự rà bảy nghi vấn: lớp van/minibus ở s02f12 và s05f46; phạm vi/sót Cyclist ở s03f43; phạm vi/sót Pedestrian ở s04f18 và s04f55; che khuất/occluded ở s05f13 và s05f29. Không có thay đổi hình học giữa bản export B trước và sau xác nhận; xác nhận của học viên không phải kết quả QC độc lập.
 - QC chéo: bỏ qua — **không tìm được peer phù hợp để QC chéo**.
 
 ## 5. Giới hạn
