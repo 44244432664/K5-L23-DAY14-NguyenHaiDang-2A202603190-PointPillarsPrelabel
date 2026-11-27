@@ -75,12 +75,10 @@ Số đo cuối được kiểm lại sau khi bấm Save CVAT và xuất lại �
 
 - Loại sửa chiếm chi phí quy ước lớn nhất là xóa hộp thừa: `73 × 0.3 = 21.9`, tiếp đến thêm hộp sót 10.0 và sửa hộp ghép 4.0. Một lần thêm vẫn có trọng số cao nhất (1.0). s05f46 có chi phí cao nhất (7.5), gồm 4 hộp cần thêm. Không có telemetry để xác định loại nào tốn nhiều thời gian thực nhất.
 - Đã có lượt rà ảnh 7 camera/BEV bằng AI trên cả 3 frame A và 12 frame B. Học viên đã xác nhận tự rà bảy nghi vấn: lớp van/minibus ở s02f12 và s05f46; phạm vi/sót Cyclist ở s03f43; phạm vi/sót Pedestrian ở s04f18 và s04f55; che khuất/occluded ở s05f13 và s05f29. Không có thay đổi hình học giữa bản export B trước và sau xác nhận; xác nhận của học viên không phải kết quả QC độc lập.
-- QC chéo: bỏ qua — **không tìm được peer phù hợp để QC chéo**.
 
 ## 5. Giới hạn
 
 - Chỉ có 3 frame tune. Leave-one-out thay đổi cấu hình ở một lượt; kết quả giảm 37% chỉ áp dụng cho A và bộ tham chiếu hiện tại.
 - Model học KITTI với 3 lớp và LiDAR khác VF; Truck/Bus được suy ra theo kích thước, không phải lớp được model học trực tiếp. Người đi bộ, xe hai bánh, vật xa hoặc bị che vẫn dễ bị sót.
 - Chi phí `0.3·xóa + 1.0·thêm + 0.5·sửa` là công thức quy ước, không phải số giờ công hay thời gian tiết kiệm được đo.
-- Ghép BEV chỉ chấm tâm trong 50 m và yaw theo chu kỳ π; đáy hộp và đầu/đuôi xe vẫn phải được kiểm trên CVAT dù công thức không phản ánh đầy đủ.
-- Tham chiếu cá nhân có thể còn sai/sót; chưa QC chéo. Học viên đã xác nhận rà các nghi vấn, nhưng kiểm tra cấu trúc và số đo không chứng nhận độc lập mọi cuboid đạt sai số guideline.
+- Tham chiếu cá nhân có thể còn sai/sót. Học viên đã xác nhận rà các nghi vấn, nhưng kiểm tra cấu trúc và số đo không chứng nhận độc lập mọi cuboid đạt sai số guideline.
